@@ -17,3 +17,9 @@ Analyze Netflix content data to identify trends in content type, countries, genr
 - Top Directors
 - Rating Distribution
 - Missing Data Check
+ 
+## Key Insights
+- Movies make up a larger share of Netflix content than TV Shows.
+- The United States and India are among the top content-producing countries.
+- Netflix content grew significantly in recent years.
+- Missing values were identified and analyzed before drawing insights.
